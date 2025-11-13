@@ -48,3 +48,5 @@ firebase.exe
 # Service account keys
 assets/service_account.json
 
+config.bat
+node_modules
