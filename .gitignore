@@ -53,3 +53,5 @@ lib/config/api_keys_secret.dart
 **/api_keys_secret.dart
 *.secret.dart
 
+config.bat
+node_modules
