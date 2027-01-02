@@ -37,7 +37,7 @@ class _LoginPageState extends State<LoginPage> {
         });
       }
 
-      debugPrint('FCM Token: $token');
+      // Token logging disabled for security
 
       FirebaseMessaging.instance.onTokenRefresh.listen((newToken) {
         debugPrint('FCM Token Refreshed: $newToken');

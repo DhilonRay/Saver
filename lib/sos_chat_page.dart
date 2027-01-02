@@ -30,7 +30,7 @@ class _SOSChatPageState extends State<SOSChatPage> {
     "What is NeoSaver?":
         "NeoSaver is a smart emergency response app that connects users to nearby ground and air ambulances with live tracking and verified service providers.",
     "What is the emergency number?":
-        "Call at 01793399913.",
+        "Call 999 (national emergency) or use the ambulance directory in the NeoSaver app.",
     "How can I book an ambulance using NeoSaver?":
         "To book an ambulance:\n\n1. Open the NeoSaver app and log in.\n2. Enable location access.\n3. Tap the 'Book Ambulance' button.\n4. Select Your Preferable Air Ambulance  , Call the Number or Click On the Order Button , and confirm the booking.",
     "Is NeoSaver available in all areas of Bangladesh?":
